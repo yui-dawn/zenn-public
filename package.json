@@ -1,16 +1,16 @@
 {
   "name": "zenn-public",
   "version": "1.0.0",
-  "description": "Zenn Books - Obsidian Text Generator 実践ガイド",
+  "description": "Zenn で公開する記事・書籍の管理リポジトリ",
   "scripts": {
-    "preview": "zenn preview",
-    "new:article": "zenn new:article",
-    "new:book": "zenn new:book"
+    "preview": "zenn-cli preview",
+    "new:article": "zenn-cli new:article",
+    "new:book": "zenn-cli new:book"
   },
   "keywords": [
     "zenn",
-    "obsidian",
-    "text-generator"
+    "articles",
+    "books"
   ],
   "author": "yui-dawn",
   "license": "MIT",
