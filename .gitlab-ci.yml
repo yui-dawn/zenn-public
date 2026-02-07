@@ -1,0 +1,23 @@
+stages:
+  - mirror
+
+# GitHubへのミラーリングジョブ
+mirror-to-github:
+  stage: mirror
+  only:
+    - main
+  before_script:
+    # SSH設定
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo "$GITHUB_MIRROR_SSH_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+    - ssh-keyscan github.com >> ~/.ssh/known_hosts
+    - git config --global user.email "ci@gitlab.com"
+    - git config --global user.name "GitLab CI"
+  script:
+    # GitHubリポジトリにpush
+    - git remote add github git@github.com:yui-dawn/zenn-public.git || true
+    - git push github HEAD:main --force --tags
+  tags:
+    - docker

@@ -1,0 +1,16 @@
+title: "Obsidian Text Generator 実践ガイド"
+summary: "AI × Obsidian で執筆を加速する - Text Generator活用術。日本語ユーザー向けに最適化された実践ガイド。"
+topics: ["obsidian", "ai", "text-generator", "llm", "productivity"]
+published: false
+price: 0
+chapters:
+  - 01-introduction
+  - 02-installation
+  - 03-provider-guide
+  - 04-basic-usage
+  - 05-templates-intro
+  - 06-context-variables
+  - 07-advanced-templates
+  - 08-practical-examples
+  - 09-tips-and-tricks
+  - 10-reference
