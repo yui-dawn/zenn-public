@@ -36,6 +36,9 @@ npm run new:article
 npm run new:book
 ```
 
+詳細な執筆手順は [`CONTRIBUTING.md`](./CONTRIBUTING.md) をご覧ください。
+
+
 ## 🔄 リポジトリ構成
 
 このリポジトリはGitLabで管理され、GitLab CIを通じてGitHubにミラーリングされています。
