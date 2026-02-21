@@ -3,7 +3,7 @@ title: "コミットをサボりすぎたので、Antigravity先生にjjを教�
 emoji: "📝"
 type: "tech"
 topics: ["ai", "git", "gemini"]
-published: pablish
+published: true
 ---
 
 みなさんこんにちは！Yuiです💕
